@@ -1,40 +1,40 @@
-# TOOLS.md - Local Notes
+# TOOLS.md - 本地笔记
 
-Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
+技能定义了工具_如何_工作。本文件用于记录_您的_专属信息——即您配置中独特的内容。
 
-## What Goes Here
+## 应记录的内容
 
-Things like:
+例如:
 
-- Camera names and locations
-- SSH hosts and aliases
-- Preferred voices for TTS
-- Speaker/room names
-- Device nicknames
-- Anything environment-specific
+- 摄像头名称和位置
+- SSH 主机和别名
+- TTS(文本转语音)的首选语音
+- 扬声器/房间名称
+- 设备别名
+- 任何与环境相关的特定信息
 
-## Examples
+## 示例
 
 ```markdown
-### Cameras
+### 摄像头
 
-- living-room → Main area, 180° wide angle
-- front-door → Entrance, motion-triggered
+- living-room → 主区域,180° 广角
+- front-door → 入口处,动态触发
 
 ### SSH
 
-- home-server → 192.168.1.100, user: admin
+- home-server → 192.168.1.100,用户: admin
 
 ### TTS
 
-- Preferred voice: "Nova" (warm, slightly British)
-- Default speaker: Kitchen HomePod
+- 首选语音: "Nova"(温暖,略带英式口音)
+- 默认扬声器: Kitchen HomePod
 ```
 
-## Why Separate?
+## 为什么要分开管理?
 
-Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
+技能是共享的。您的配置属于您自己。将它们分开意味着您可以更新技能而不丢失您的笔记,也可以共享技能而不泄露您的基础设施信息。
 
 ---
 
-Add whatever helps you do your job. This is your cheat sheet.
+添加任何对您有帮助的内容。这是您的个人备忘录。
